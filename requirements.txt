@@ -1,0 +1,9 @@
+streamlit
+pandas
+requests
+beautifulsoup4
+python-dotenv
+groq
+google-generativeai
+lxml
+scikit-learn
