@@ -382,8 +382,9 @@ def main():
     
     if provider == "Groq":
         model_name = st.sidebar.text_input("Groq Model", value="llama-3.3-70b-versatile")
-        # API Key adjusted in code as requested
-        api_key = os.getenv("GROQ_API_KEY", "YOUR_GROQ_API_KEY_HERE")
+        api_key = os.getenv("GROQ_API_KEY")
+        if not api_key:
+            api_key = st.sidebar.text_input("Enter Groq API Key", type="password")
     else:
         model_name = st.sidebar.text_input("Gemini Model", value="gemini-2.5-flash")
         api_key = os.getenv("GEMINI_API_KEY")
